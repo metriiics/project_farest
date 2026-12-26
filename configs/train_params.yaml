@@ -1,0 +1,8 @@
+train:
+  batch_size: 8
+  lr: 0.002
+  eval_freq: 5000
+  eval_iter: 50
+  hellaswag_freq: 5000
+  save_freq: 20_000
+  log_freq: 100
